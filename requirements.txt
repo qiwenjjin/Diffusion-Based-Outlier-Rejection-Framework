@@ -1,0 +1,10 @@
+torch
+numpy
+omegaconf
+h5py
+opencv-python
+six
+tqdm
+tensorboardX
+# Required by dump_match/extract_feature.py only:
+torchvision

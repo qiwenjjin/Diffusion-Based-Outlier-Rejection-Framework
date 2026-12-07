@@ -1,0 +1,17 @@
+diffuser:
+    name: diffusers.diffuser
+    steps: 4096
+    learn_sigma: False
+    sigma_small: False
+    noise_schedule: "linear"
+    use_kl: False
+    predict_xstart: True
+    rescale_timesteps: False
+    rescale_learned_sigmas: True
+    timestep_respacing: ""
+    ddim_steps: 2
+    schedule_sampler: "uniform"
+    use_ddim: True
+    clip_denoised: True
+    diffuser_loss_weight: 1
+    scale: 2
